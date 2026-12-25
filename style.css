@@ -39,6 +39,10 @@ main {
   border: 3px solid #e5e5e1;
   width: 300px;
 }
+.sec1:hover{
+border: 3px dotted orange;
+
+}
 .p1 {
   font-weight: 900;
   color: #121212;
